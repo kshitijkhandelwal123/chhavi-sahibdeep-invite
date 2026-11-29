@@ -1,0 +1,12 @@
+CHHAVI & SAHIBDEEP – ANAND KARAJ INVITATION
+===========================================
+Edit details.js (pencil icon on GitHub). Everything is in that one file.
+
+  events            -> Anand Karaj time (now 9:30 AM – confirm), Reception of Baraat 11:30 AM
+  weddingDateTime   -> the countdown counts to this
+  whatsapp          -> RSVP WhatsApp number (country code, no +)
+  specialInvite     -> "Special invitation from …" line on the card
+  linkHosts         -> extra links: a site address containing "aditi-rahul" shows
+                       "Special invitation from Aditi & Rahul", "kirti-varun" shows Kirti & Varun
+  music             -> put the song in music/ as song.mp3
+Images are in the images folder. Date cards appear on every visit.
