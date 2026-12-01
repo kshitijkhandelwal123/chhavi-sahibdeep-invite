@@ -7,6 +7,7 @@ window.WEDDING = {
   /* ---- couple (first name shows first everywhere) ---- */
   groom: "Chhavi",                     /* first name shown (the bride) */
   bride: "Sahibdeep",                  /* second name shown (the groom) */
+  envDate: "10 · 01 · 2027",   // date on the card inside the envelope
   monogram: "C & S",
   groomLabel: "Our loving daughter",
   groomParents: "Sdn. Inderbir & S. Arminder Singh Bedi",
@@ -15,14 +16,14 @@ window.WEDDING = {
 
   /* ---- opening ---- */
   gateEyebrow: "",
-  gateText: "Tap the crest to open the invitation",
+  gateText: "Tap the seal to open",
   countFrom: 3,
-  gateReveal: "Waheguru ji ka Khalsa, Waheguru ji ki Fateh",
+  gateReveal: "",
   gateImage: "images/venue-entrance.jpg",
 
   /* ---- words ---- */
   heroEyebrow: "Together with their families",
-  place: "Siddhartha Resort · Ludhiana",
+  place: "Siddhartha Resort, Pakhowal Road, Ludhiana",
   blessing: "With the heavenly blessings of\nSdn. Nirmal Kaur Bedi & S. Harinder Singh Bedi",
   tagline: "",
   inviteLine: "Sdn. Inderbir & S. Arminder Singh Bedi solicit your gracious presence on the auspicious occasion of the wedding ceremony of their loving daughter",
@@ -63,8 +64,8 @@ window.WEDDING = {
   /* ---- events ---- */
   eventsEyebrow: "Sunday · 10th January 2027",
   events: [
-    { name: "The Sacred Union", title: "Anand Karaj",        date: "Sunday · 10 Jan 2027", time: "9:30 AM",  note: "Four lavaan, one lifetime — blessed in the presence of Guru Granth Sahib Ji", image: "images/ev-anand.jpg",  focus: "50% 72%" },
-    { name: "The Grand Welcome", title: "Reception of Baraat", date: "Sunday · 10 Jan 2027", time: "11:30 AM", note: "Dhol, flowers & warm hugs as we welcome the baraat",                       image: "images/ev-baraat.jpg", focus: "40% 60%" }
+    { name: "The Sacred Union", title: "Anand Karaj",        date: "Sunday\n10 Jan 2027", time: "9:30 AM",  note: "Four lavaan, one lifetime — blessed in the presence of Guru Granth Sahib Ji", image: "images/ev-anand.jpg",  focus: "50% 72%" },
+    { name: "The Grand Welcome", title: "Reception of Baraat", date: "Sunday\n10 Jan 2027", time: "11:30 AM", note: "Dhol, flowers & warm hugs as we welcome the baraat",                       image: "images/ev-baraat.jpg", focus: "55% 45%" }
   ],
 
   /* ---- venue ---- */
@@ -86,7 +87,7 @@ window.WEDDING = {
   hashtag: "#ChhaviWedsSahibdeep",
   music: "music/song.mp3",
 
-  theme: { ink: "#3e4a66", blue: "#6f86a8", sky: "#dbe6f2", mist: "#fbf7ec", gold: "#b8954e" },
+  theme: { ink: "#4a3f33", blue: "#8a6f45", sky: "#efe6d4", mist: "#fbf8f1", gold: "#b08d4f" },
 
   hideSections: ["dress", "story", "postcard"]
 };
