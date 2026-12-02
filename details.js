@@ -10,9 +10,9 @@ window.WEDDING = {
   envDate: "10 · 01 · 2027",   // date on the card inside the envelope
   monogram: "C & S",
   groomLabel: "Our loving daughter",
-  groomParents: "Sdn. Inderbir & S. Arminder Singh Bedi",
+  groomParents: "Sdn. Inderbir\n&\nS. Arminder Singh Bedi",   // \n = new line
   brideLabel: "S/o",
-  brideParents: "Sdn. Sushwinder & S. Jaspal Singh Kalsi",
+  brideParents: "Sdn. Sushwinder\n&\nS. Jaspal Singh Kalsi",
 
   /* ---- opening ---- */
   gateEyebrow: "",
@@ -65,7 +65,7 @@ window.WEDDING = {
   eventsEyebrow: "Sunday · 10th January 2027",
   events: [
     { name: "The Sacred Union", title: "Anand Karaj",        date: "Sunday\n10 Jan 2027", time: "9:30 AM",  note: "Four lavaan, one lifetime — blessed in the presence of Guru Granth Sahib Ji", image: "images/ev-anand.jpg",  focus: "50% 72%" },
-    { name: "The Grand Welcome", title: "Reception of Baraat", date: "Sunday\n10 Jan 2027", time: "11:30 AM", note: "Dhol, flowers & warm hugs as we welcome the baraat",                       image: "images/ev-baraat.jpg", focus: "55% 45%" }
+    { name: "The Grand Welcome", title: "Reception of Baraat", date: "Sunday\n10 Jan 2027", time: "11:30 AM", note: "Dhol, flowers & warm hugs as we welcome the baraat",                       image: "images/ev-baraat.jpg", focus: "52% 50%" }
   ],
 
   /* ---- venue ---- */

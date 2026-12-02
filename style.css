@@ -1399,3 +1399,5 @@ input,textarea{font-size:18px!important}
 .ev .tx{min-width:0;overflow:visible;padding-left:4px;padding-right:4px}
 .ev .tx .d{white-space:nowrap;letter-spacing:.08em!important;font-size:12px!important;font-weight:600;color:#7a5f36!important;overflow:visible}
 .ev .tx .d{white-space:pre-line!important;letter-spacing:.14em!important;font-size:12.5px!important;line-height:1.6}
+/* v78: parents' names on neat separate lines */
+#gp,#bp{white-space:pre-line!important;line-height:1.35!important}
