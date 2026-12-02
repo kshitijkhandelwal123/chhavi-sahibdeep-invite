@@ -1401,3 +1401,8 @@ input,textarea{font-size:18px!important}
 .ev .tx .d{white-space:pre-line!important;letter-spacing:.14em!important;font-size:12.5px!important;line-height:1.6}
 /* v78: parents' names on neat separate lines */
 #gp,#bp{white-space:pre-line!important;line-height:1.35!important}
+/* v79: "Scroll" sits in its own space at the bottom of the first page and fades once you scroll */
+#hero{display:flex!important;flex-direction:column!important;padding-bottom:0!important}
+#hero .hero-txt{top:0!important;flex:1 0 auto}
+#hero .scroll{position:relative!important;bottom:auto!important;left:auto;right:auto;margin:28px 0 calc(18px + env(safe-area-inset-bottom));flex:0 0 auto;transition:opacity .4s ease}
+body.scrolled #hero .scroll{opacity:0!important;pointer-events:none}

@@ -220,3 +220,6 @@ tick();setInterval(tick,1000);
 set("compFam",W.compliments||"");
 set("spInv",W.specialInvite?("Special invitation from "+W.specialInvite):"");
 })();
+
+/* hide the "Scroll" hint once the guest starts scrolling */
+(function(){function c(){document.body.classList.toggle("scrolled",(window.scrollY||document.documentElement.scrollTop)>30)}addEventListener("scroll",c,{passive:true});c()})();
