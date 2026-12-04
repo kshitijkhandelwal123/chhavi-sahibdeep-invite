@@ -1406,3 +1406,16 @@ input,textarea{font-size:18px!important}
 #hero .hero-txt{top:0!important;flex:1 0 auto}
 #hero .scroll{position:relative!important;bottom:auto!important;left:auto;right:auto;margin:28px 0 calc(18px + env(safe-area-inset-bottom));flex:0 0 auto;transition:opacity .4s ease}
 body.scrolled #hero .scroll{opacity:0!important;pointer-events:none}
+
+/* =================== v80 =================== */
+/* 1. top date styled like the bold "Tap the seal to open" button */
+#gate .g-stage .g-date,#gate p.g-date{font:700 17px 'Cinzel',serif!important;letter-spacing:.2em!important;color:#4a3f33!important;background:linear-gradient(180deg,#fffdf7,#f6ecda)!important;padding:10px 20px 10px 24px!important;border-radius:40px!important;box-shadow:0 0 0 1px rgba(176,141,79,.8),0 10px 22px rgba(110,85,50,.22)!important}
+/* 2. invitation line on the envelope card */
+.e-card small#eInv{font:600 9.5px 'Cinzel',serif!important;letter-spacing:.14em!important;line-height:1.55;max-width:88%;color:#7d6a45!important;margin-top:3px}
+.e-card b{font-size:clamp(24px,7.2vw,31px)!important}
+/* 3. venue pictures inside the venue section */
+#venue .vgal{margin:6px -6px 22px;position:relative}
+#venue .vgal .g-lights{margin-bottom:-6px}
+/* 4. closing families on two lines */
+#fam{white-space:pre-line!important;text-transform:none!important;font-family:'Playfair Display',serif!important;font-style:italic;font-size:17px!important;letter-spacing:.03em!important;line-height:1.6!important;max-width:none!important;color:#7d5c22!important}
+#fam::first-line{font-size:15px}

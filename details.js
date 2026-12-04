@@ -8,6 +8,7 @@ window.WEDDING = {
   groom: "Chhavi",                     /* first name shown (the bride) */
   bride: "Sahibdeep",                  /* second name shown (the groom) */
   envDate: "10 · 01 · 2027",   // date on the card inside the envelope
+  envInvite: "You are cordially invited to the wedding of",
   monogram: "C & S",
   groomLabel: "Our loving daughter",
   groomParents: "Sdn. Inderbir\n&\nS. Arminder Singh Bedi",   // \n = new line
@@ -46,7 +47,7 @@ window.WEDDING = {
   venueFocus: "50% 45%",
   postcards: [],
 
-  /* "Where we'll celebrate" – the venue */
+  /* venue pictures – slide inside the Venue section */
   gallery: [
     { src: "images/venue-lawn.jpg",     cap: "Sunlit lawns" },
     { src: "images/venue-entrance.jpg", cap: "A warm welcome" },
@@ -64,13 +65,13 @@ window.WEDDING = {
   /* ---- events ---- */
   eventsEyebrow: "Sunday · 10th January 2027",
   events: [
-    { name: "The Sacred Union", title: "Anand Karaj",        date: "Sunday\n10 Jan 2027", time: "9:30 AM",  note: "Four lavaan, one lifetime — blessed in the presence of Guru Granth Sahib Ji", image: "images/ev-anand.jpg",  focus: "50% 72%" },
-    { name: "The Grand Welcome", title: "Reception of Baraat", date: "Sunday\n10 Jan 2027", time: "11:30 AM", note: "Dhol, flowers & warm hugs as we welcome the baraat",                       image: "images/ev-baraat.jpg", focus: "52% 50%" }
+    { name: "The Sacred Union", title: "Anand Karaj",        date: "Sunday\n10 Jan 2027", time: "9:30 AM",  note: "Gurudwara Sri Guru Singh Sabha, Sarabha Nagar", image: "images/ev-anand.jpg",  focus: "50% 72%" },
+    { name: "The Grand Welcome", title: "Reception of Baraat", date: "Sunday\n10 Jan 2027", time: "11:00 AM", note: "Dhol, flowers & warm hugs as we welcome the baraat",                       image: "images/ev-baraat.jpg", focus: "45% 50%" }
   ],
 
   /* ---- venue ---- */
   venueNote: "Sunlit lawns, blossoming bougainvillea and golden evenings — we would be honoured to celebrate with you.",
-  venueCity: "Ludhiana, Punjab",
+  venueCity: "",
   venueName: "Siddhartha Resort",
   venueAddress: "Pakhowal Road, Ludhiana",
   mapLink: "https://maps.google.com/maps/place//data=!4m2!3m1!1s0x391a81fac0a81229:0x63f673ca7dcd0fd0?entry=s&hl=en",
@@ -79,11 +80,13 @@ window.WEDDING = {
 
   /* ---- RSVP (WhatsApp) ---- */
   whatsapp: "919888003149",            /* country code + number, no + sign */
-  rsvpBy: "20th Dec 2026",
+  rsvpBy: "25th Dec 2026",
+  rsvpYes: "Yes, I'll be there",
+  rsvpNo: "Sending blessings virtually",
 
   /* ---- closing ---- */
   closing: "Your presence and blessings will make our day complete.",
-  families: "With love — The Bedi & Kalsi Families",
+  families: "With love,\nThe Bedi & Kalsi Families",   // \n = new line
   hashtag: "#ChhaviWedsSahibdeep",
   music: "music/song.mp3",
 

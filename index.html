@@ -14,7 +14,7 @@
     </div>
     <div class="envl" id="envl">
       <div class="e-back"></div>
-      <div class="e-card"><span class="ec-ik">ੴ</span><small>You are cordially invited</small><b id="eNames"></b><i class="e-orn"></i><span id="eDate"></span></div>
+      <div class="e-card"><span class="ec-ik">ੴ</span><small id="eInv">You are cordially invited to the wedding of</small><b id="eNames"></b><i class="e-orn"></i><span id="eDate"></span></div>
       <svg class="e-front" viewBox="0 0 145 100" preserveAspectRatio="none"><defs><linearGradient id="ef" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffcf5"/><stop offset="1" stop-color="#f3e8d4"/></linearGradient><linearGradient id="eg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3dc9e"/><stop offset=".5" stop-color="#b8923f"/><stop offset="1" stop-color="#ead08c"/></linearGradient></defs>
         <path d="M0 100 V2 L72.5 62 L145 2 V100Z" fill="url(#ef)"/><path d="M0 2 L72.5 62 L145 2" fill="none" stroke="url(#eg)" stroke-width=".9"/>
         <path d="M4 96 H141" stroke="url(#eg)" stroke-width=".5"/></svg>
@@ -87,16 +87,7 @@
   </div>
 </section>
 
-<section id="gallery" class="mist">
-  <div class="eyebrow">Where we'll celebrate</div>
-  <h2>Siddhartha Resort</h2>
-  <div class="orn"><i></i><b>✦</b><i></i></div>
-  <svg class="g-lights" viewBox="0 0 360 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6 Q90 52 180 22 T360 6" fill="none" stroke="#c9a24e" stroke-width="1.2"/><g class="bulb" style="animation-delay:0.00s"><path d="M22.5 16.3v4" stroke="#c9a24e" stroke-width="1"/><circle cx="22.5" cy="24.3" r="5"/></g><g class="bulb" style="animation-delay:0.37s"><path d="M45.0 24.2v4" stroke="#c9a24e" stroke-width="1"/><circle cx="45.0" cy="32.2" r="5"/></g><g class="bulb" style="animation-delay:0.74s"><path d="M67.5 29.8v4" stroke="#c9a24e" stroke-width="1"/><circle cx="67.5" cy="37.8" r="5"/></g><g class="bulb" style="animation-delay:1.11s"><path d="M90.0 33.0v4" stroke="#c9a24e" stroke-width="1"/><circle cx="90.0" cy="41.0" r="5"/></g><g class="bulb" style="animation-delay:1.48s"><path d="M112.5 33.8v4" stroke="#c9a24e" stroke-width="1"/><circle cx="112.5" cy="41.8" r="5"/></g><g class="bulb" style="animation-delay:1.85s"><path d="M135.0 32.2v4" stroke="#c9a24e" stroke-width="1"/><circle cx="135.0" cy="40.2" r="5"/></g><g class="bulb" style="animation-delay:2.22s"><path d="M157.5 28.3v4" stroke="#c9a24e" stroke-width="1"/><circle cx="157.5" cy="36.3" r="5"/></g><g class="bulb" style="animation-delay:2.59s"><path d="M202.5 15.2v4" stroke="#c9a24e" stroke-width="1"/><circle cx="202.5" cy="23.2" r="5"/></g><g class="bulb" style="animation-delay:0.36s"><path d="M225.0 9.8v4" stroke="#c9a24e" stroke-width="1"/><circle cx="225.0" cy="17.8" r="5"/></g><g class="bulb" style="animation-delay:0.73s"><path d="M247.5 5.7v4" stroke="#c9a24e" stroke-width="1"/><circle cx="247.5" cy="13.7" r="5"/></g><g class="bulb" style="animation-delay:1.10s"><path d="M270.0 3.0v4" stroke="#c9a24e" stroke-width="1"/><circle cx="270.0" cy="11.0" r="5"/></g><g class="bulb" style="animation-delay:1.47s"><path d="M292.5 1.7v4" stroke="#c9a24e" stroke-width="1"/><circle cx="292.5" cy="9.7" r="5"/></g><g class="bulb" style="animation-delay:1.84s"><path d="M315.0 1.8v4" stroke="#c9a24e" stroke-width="1"/><circle cx="315.0" cy="9.8" r="5"/></g><g class="bulb" style="animation-delay:2.21s"><path d="M337.5 3.2v4" stroke="#c9a24e" stroke-width="1"/><circle cx="337.5" cy="11.2" r="5"/></g></svg>
-  <div class="gwrap">
-    <div class="gslides" id="gal"></div>
-    <div class="gctl"><button id="gPrev" aria-label="Previous">‹</button><div class="gdots" id="gDots"></div><button id="gNext" aria-label="Next">›</button></div>
-  </div>
-</section>
+
 
 
 
@@ -137,12 +128,16 @@
 <section id="venue" class="mist">
   <div class="eyebrow">The venue</div>
   <h2>We're celebrating at</h2>
-  <div class="varch reveal-up" id="vimgWrap"><div class="in"><img id="vimg" alt="Venue"></div></div>
+  <div id="gallery" class="vgal"><svg class="g-lights" viewBox="0 0 360 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6 Q90 52 180 22 T360 6" fill="none" stroke="#c9a24e" stroke-width="1.2"/><g class="bulb" style="animation-delay:0.00s"><path d="M22.5 16.3v4" stroke="#c9a24e" stroke-width="1"/><circle cx="22.5" cy="24.3" r="5"/></g><g class="bulb" style="animation-delay:0.37s"><path d="M45.0 24.2v4" stroke="#c9a24e" stroke-width="1"/><circle cx="45.0" cy="32.2" r="5"/></g><g class="bulb" style="animation-delay:0.74s"><path d="M67.5 29.8v4" stroke="#c9a24e" stroke-width="1"/><circle cx="67.5" cy="37.8" r="5"/></g><g class="bulb" style="animation-delay:1.11s"><path d="M90.0 33.0v4" stroke="#c9a24e" stroke-width="1"/><circle cx="90.0" cy="41.0" r="5"/></g><g class="bulb" style="animation-delay:1.48s"><path d="M112.5 33.8v4" stroke="#c9a24e" stroke-width="1"/><circle cx="112.5" cy="41.8" r="5"/></g><g class="bulb" style="animation-delay:1.85s"><path d="M135.0 32.2v4" stroke="#c9a24e" stroke-width="1"/><circle cx="135.0" cy="40.2" r="5"/></g><g class="bulb" style="animation-delay:2.22s"><path d="M157.5 28.3v4" stroke="#c9a24e" stroke-width="1"/><circle cx="157.5" cy="36.3" r="5"/></g><g class="bulb" style="animation-delay:2.59s"><path d="M202.5 15.2v4" stroke="#c9a24e" stroke-width="1"/><circle cx="202.5" cy="23.2" r="5"/></g><g class="bulb" style="animation-delay:0.36s"><path d="M225.0 9.8v4" stroke="#c9a24e" stroke-width="1"/><circle cx="225.0" cy="17.8" r="5"/></g><g class="bulb" style="animation-delay:0.73s"><path d="M247.5 5.7v4" stroke="#c9a24e" stroke-width="1"/><circle cx="247.5" cy="13.7" r="5"/></g><g class="bulb" style="animation-delay:1.10s"><path d="M270.0 3.0v4" stroke="#c9a24e" stroke-width="1"/><circle cx="270.0" cy="11.0" r="5"/></g><g class="bulb" style="animation-delay:1.47s"><path d="M292.5 1.7v4" stroke="#c9a24e" stroke-width="1"/><circle cx="292.5" cy="9.7" r="5"/></g><g class="bulb" style="animation-delay:1.84s"><path d="M315.0 1.8v4" stroke="#c9a24e" stroke-width="1"/><circle cx="315.0" cy="9.8" r="5"/></g><g class="bulb" style="animation-delay:2.21s"><path d="M337.5 3.2v4" stroke="#c9a24e" stroke-width="1"/><circle cx="337.5" cy="11.2" r="5"/></g></svg><div class="gwrap">
+    <div class="gslides" id="gal"></div>
+    <div class="gctl"><button id="gPrev" aria-label="Previous">‹</button><div class="gdots" id="gDots"></div><button id="gNext" aria-label="Next">›</button></div>
+  </div></div>
+  <img id="vimg" alt="" hidden>
   <div class="vname" id="vName"></div>
   <p class="vaddr" id="vAddr"></p>
   <p class="vnote" id="vNote"></p>
   <a class="btn" id="mapBtn" target="_blank" rel="noopener">◉ Find your way ↗</a>
-  <p class="vcity" id="vCity"></p>
+  
 </section>
 
 
@@ -158,8 +153,8 @@
       <label class="l" for="gName">Your name</label>
       <input type="text" id="gName" placeholder="Full name">
       <div class="seg">
-        <label><input type="radio" name="att" value="yes" checked><span>Yes, I'll be there</span></label>
-        <label><input type="radio" name="att" value="no"><span>Sorry, can't make it</span></label>
+        <label><input type="radio" name="att" value="yes" checked><span id="rYes">Yes, I'll be there</span></label>
+        <label><input type="radio" name="att" value="no"><span id="rNo">Sending blessings virtually</span></label>
       </div>
       <label class="l" for="msg">A message for the couple (optional)</label>
       <textarea id="msg" rows="3" placeholder="Your blessings & wishes…"></textarea>

@@ -14,7 +14,7 @@ var T=W.theme||{},rs=document.documentElement.style;
 
 /* ---------- fill content ---------- */
 function set(id,v){var e=$(id);if(e)e.textContent=v==null?"":v}
-set("mono",W.monogram);set("sealMono",W.monogram);set("eNames",W.groom+" & "+W.bride);set("eDate",W.envDate||"10 · 01 · 2027");set("mono2",W.monogram);
+set("mono",W.monogram);set("sealMono",W.monogram);set("eNames",W.groom+" and "+W.bride);if(W.envInvite)set("eInv",W.envInvite);if(W.rsvpYes)set("rYes",W.rsvpYes);if(W.rsvpNo)set("rNo",W.rsvpNo);set("eDate",W.envDate||"10 · 01 · 2027");set("mono2",W.monogram);
 set("gEyebrow",W.gateEyebrow);set("gGroom",W.groom);set("gBride",W.bride);set("gTap",W.gateText);
 set("hEyebrow",W.heroEyebrow);set("groom",W.groom);set("bride",W.bride);
 set("hDate",W.dateDay+" · "+W.dateMonth+" · "+W.dateYear);set("hPlace",W.place);
@@ -25,7 +25,7 @@ if(W.footerImage!=null){if(W.footerImage)$("footImg").src=W.footerImage;else $("
 if(W.postcards&&W.postcards.length){set("pcEyebrow",W.postcardEyebrow||"");set("pcTitle",W.postcardTitle||"");set("pcNote",W.postcardNote||"");
   $("pcs").innerHTML=W.postcards.map(function(p,i){return '<figure class="pc reveal-up p'+i+'"><img loading="lazy" src="'+p.src+'" alt=""><figcaption>'+(p.cap||"")+'</figcaption></figure>'}).join("")}
 else{var _pc=$("postcard");if(_pc)_pc.style.display="none"}
-set("eNames",W.groom+" & "+W.bride);set("eDate",W.dateDay+" · "+W.dateMonth+" · "+W.dateYear);
+set("eNames",W.groom+" and "+W.bride);if(W.envInvite)set("eInv",W.envInvite);if(W.rsvpYes)set("rYes",W.rsvpYes);if(W.rsvpNo)set("rNo",W.rsvpNo);set("eDate",W.dateDay+" · "+W.dateMonth+" · "+W.dateYear);
 if(W.gateImage&&$("gCity"))$("gCity").src=W.gateImage;
 if(W.heroImage){$("heroImg").src=W.heroImage;}if(W.heroFocus){$("heroImg").style.objectPosition=W.heroFocus}
 set("dDay",W.dateDay);set("dMon",W.dateMonth);set("dYr",W.dateYear);set("dTime",W.dateNote||"");
@@ -175,7 +175,7 @@ nextHint();if(allDone())$("dFull").classList.add("show");
 /* ---------- gallery slider ---------- */
 (function(){
   var items=(W.gallery||[]).map(function(g){return typeof g==="string"?{src:g,cap:""}:g});
-  var box=$("gal");if(!items.length){$("gallery").style.display="none";return}
+  var box=$("gal");if(!items.length){if($("gallery"))$("gallery").style.display="none";return}
   box.innerHTML=items.map(function(g){return '<figure class="gs"><div class="fr"><img loading="lazy" src="'+g.src+'" alt=""></div>'+(g.cap?'<figcaption>'+g.cap+'</figcaption>':"")+'</figure>'}).join("");
   var sl=[].slice.call(box.children),dots=$("gDots");dots.innerHTML=sl.map(function(_,i){return '<i data-i="'+i+'"></i>'}).join("");
   function cur(){var m=box.scrollLeft+box.clientWidth/2,b=0,bd=1e9;sl.forEach(function(s,i){var d=Math.abs(s.offsetLeft+s.offsetWidth/2-m);if(d<bd){bd=d;b=i}});return b}
@@ -212,7 +212,7 @@ tick();setInterval(tick,1000);
   
   function say(t){note.textContent=t;note.className="rsvp-status err"}
   function build(){var n=$("gName").value.trim(),m=$("msg").value.trim(),yes=document.querySelector("input[name=att]:checked").value==="yes";
-    var t="RSVP – "+W.groom+" & "+W.bride+" Wedding\n\nName: "+(n||"—")+"\nWill attend: "+(yes?"Yes, I'll be there":"Sorry, can't make it")+(m?"\n\nMessage: "+m:"");
+    var t="RSVP – "+W.groom+" & "+W.bride+" Wedding\n\nName: "+(n||"—")+"\nWill attend: "+(yes?(W.rsvpYes||"Yes, I'll be there"):(W.rsvpNo||"Sending blessings virtually"))+(m?"\n\nMessage: "+m:"");
     btn.href="https://wa.me/"+num+"?text="+encodeURIComponent(t)}
   $("form").addEventListener("input",build);$("form").addEventListener("change",build);$("form").addEventListener("submit",function(e){e.preventDefault()});build();
   btn.addEventListener("click",function(e){if(!$("gName").value.trim()){e.preventDefault();$("gName").focus();say("Please enter your name first.");return}note.textContent="";build()})})();
