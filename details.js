@@ -17,7 +17,7 @@ window.WEDDING = {
 
   /* ---- opening ---- */
   gateEyebrow: "",
-  gateText: "Tap the seal to open",
+  gateText: "Tap to open the invitation",
   countFrom: 3,
   gateReveal: "",
   gateImage: "images/venue-entrance.jpg",
