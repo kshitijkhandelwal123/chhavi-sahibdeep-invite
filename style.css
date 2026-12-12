@@ -1419,3 +1419,10 @@ body.scrolled #hero .scroll{opacity:0!important;pointer-events:none}
 /* 4. closing families on two lines */
 #fam{white-space:pre-line!important;text-transform:none!important;font-family:'Playfair Display',serif!important;font-style:italic;font-size:17px!important;letter-spacing:.03em!important;line-height:1.6!important;max-width:none!important;color:#7d5c22!important}
 #fam::first-line{font-size:15px}
+/* v81: Ik Onkar below the names on the envelope card */
+.e-card .ec-ik{font-size:30px!important;line-height:1!important;margin-top:6px;background:linear-gradient(180deg,#e9cf8a,#a8823a);-webkit-background-clip:text;background-clip:text;color:transparent!important;filter:drop-shadow(0 1px 1px rgba(110,80,40,.25))}
+.e-card small#eInv{font-size:10.5px!important}
+.e-card .ec-ik{background:none!important;color:#a07a35!important;-webkit-text-fill-color:#a07a35;filter:none!important;text-shadow:0 1px 0 #fff6dc}
+/* v82: opened card rises a little, then comes in front of the envelope so all text is readable */
+.e-card{transition:transform 1.4s cubic-bezier(.3,.7,.2,1) 1.3s,z-index 0s 2.1s!important}
+#gate.open .e-card{transform:translateY(-34%)!important;z-index:7!important;box-shadow:0 0 0 1px rgba(184,146,63,.6),inset 0 0 0 5px #fffdf8,inset 0 0 0 6px rgba(184,146,63,.5),0 14px 30px rgba(110,80,50,.28)!important}
