@@ -1426,3 +1426,7 @@ body.scrolled #hero .scroll{opacity:0!important;pointer-events:none}
 /* v82: opened card rises a little, then comes in front of the envelope so all text is readable */
 .e-card{transition:transform 1.4s cubic-bezier(.3,.7,.2,1) 1.3s,z-index 0s 2.1s!important}
 #gate.open .e-card{transform:translateY(-34%)!important;z-index:7!important;box-shadow:0 0 0 1px rgba(184,146,63,.6),inset 0 0 0 5px #fffdf8,inset 0 0 0 6px rgba(184,146,63,.5),0 14px 30px rgba(110,80,50,.28)!important}
+/* v83: when the envelope opens, the top names & date fade away so the card's names stand alone */
+#gate .g-stage .g-head{transition:opacity .7s ease .3s}
+#gate.open .g-stage .g-head{opacity:0!important}
+#gate.open .e-card{transform:translateY(-48%)!important}
